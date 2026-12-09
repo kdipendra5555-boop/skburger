@@ -1,6 +1,6 @@
 import Hero from "../Components/Hero";
-import FoodCategories from "../Components/FoodCategories";
 import FoodMenu from "../Components/FoodMenu";
+import Footer from "../Components/Footer";
 
 
 export default function Welcome() {
@@ -8,6 +8,7 @@ export default function Welcome() {
     <main className="bg-[#FFFDF8] min-h-screen">
       <Hero />
       <FoodMenu/>
+      <Footer/>
       
     </main>
   );
